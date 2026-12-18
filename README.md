@@ -1,43 +1,41 @@
 # LemonADE for macOS
 
-[**LemonADE v0.2.1 공증 완료 DMG 다운로드**](https://github.com/MinJunKweon/LemonADE-Releases/releases/download/v0.2.1/LemonADE-0.2.1-macos-arm64.dmg) · Apple Silicon · macOS 13 이상 · 21.5 MB
+[**LemonADE v0.3.0 설치 파일 다운로드**](https://github.com/MinJunKweon/LemonADE-Releases/releases/download/v0.3.0/LemonADE-0.3.0-macos-arm64.dmg) · Apple Silicon · macOS 13 이상 · 22.0 MB
 
-[릴리스 설명](https://github.com/MinJunKweon/LemonADE-Releases/releases/tag/v0.2.1) · [최신 버전](https://github.com/MinJunKweon/LemonADE-Releases/releases/latest) · [모든 버전](https://github.com/MinJunKweon/LemonADE-Releases/releases)
+[릴리스 설명](https://github.com/MinJunKweon/LemonADE-Releases/releases/tag/v0.3.0) · [최신 버전](https://github.com/MinJunKweon/LemonADE-Releases/releases/latest) · [이전 버전](https://github.com/MinJunKweon/LemonADE-Releases/releases)
 
-> [!IMPORTANT]
-> 2026년 12월 18일에 설치 파일을 공증본으로 교체했습니다. 이전에 v0.2.1을 받으셨다면 위 링크에서 다시 내려받으세요. 버전과 빌드 번호는 같고 파일명과 SHA-256이 변경되었습니다.
+## 이번 버전의 변경 사항
 
-## 서명 및 공증
-
-앱과 DMG 모두 Developer ID Application 인증서로 서명했고 Apple 공증 티켓을 각각 첨부했습니다. DMG와 설치 후 복사한 앱 모두 macOS Gatekeeper에서 `Notarized Developer ID`로 확인했습니다.
-
-| 항목 | 값 |
-| --- | --- |
-| 버전 | 0.2.1 (빌드 10) |
-| 앱 식별자 | `app.lemonade.mac` |
-| 아키텍처 | arm64 |
-| DMG 크기 | 21,525,954바이트 |
-
-## SHA-256 확인
-
-다운로드한 DMG의 SHA-256은 아래와 같습니다.
-
-```text
-aa5756d84df284d61e279e2734c76e7eee66d6b45bb553179ea44d6d3d057e9b
-```
-
-터미널에서 파일을 받은 폴더로 이동해 다음 명령을 실행하세요.
-
-```sh
-shasum -a 256 "LemonADE-0.2.1-macos-arm64.dmg"
-```
-
-[SHA256SUMS](https://github.com/MinJunKweon/LemonADE-Releases/releases/download/v0.2.1/SHA256SUMS)를 같은 폴더에 내려받았다면 `shasum -a 256 -c SHA256SUMS`로도 확인할 수 있습니다. 값이 다르면 설치를 중단하세요.
+- **현재 폴더에서 리뷰** — ⌘O로 스테이징하지 않은 변경과 미추적 파일을 확인합니다. ⇧⌘O로 대상 브랜치를 선택하면 현재 브랜치의 커밋과 이 변경을 함께 비교합니다. 별도 워크트리를 만들지 않습니다.
+- **분할 diff와 채팅** — 변경 전후를 나란히 보고 ⌃⌘S로 파일 목록을 접거나 펼칩니다. 줄·파일·리뷰 전체에 질문하고, 채팅 목록(⇧⌘C)에서 이전 대화를 검색해 이어갈 수 있습니다.
+- **코드 탐색** — Kotlin·Java 심볼을 ⌘클릭해 탐색 메뉴를 엽니다. ⌘B는 정의, ⇧⌘B는 호출 위치, ⌥⌘B는 구현 후보로 이동합니다. ⌃⌘B로 바이트코드와 diff를 전환합니다.
+- **AI 분류** — 분류 모델을 선택하고 진행 단계와 실행 로그를 확인할 수 있습니다. 대규모 변경은 관련 구현과 테스트를 함께 묶어 나누어 분석합니다.
+- **설정 초기화** — 설정(⌘,)의 초기화 탭에서 연결 정보와 앱에 저장한 토큰을 지우고 기본값으로 돌아갑니다. 작업 파일과 리뷰 기록은 유지합니다.
 
 ## 설치
 
-1. 기존 LemonADE를 종료하고 Finder에서 DMG를 엽니다.
-2. **LemonADE.app**을 오른쪽 **Applications** 폴더로 드래그합니다.
-3. 복사가 끝나면 디스크 이미지를 추출하고 응용 프로그램 폴더에서 LemonADE를 실행합니다.
+1. 기존 LemonADE를 종료한 뒤 DMG를 엽니다.
+2. **LemonADE.app**을 **Applications** 폴더로 드래그합니다.
+3. 디스크 이미지를 추출한 뒤 응용 프로그램 폴더에서 LemonADE를 실행합니다.
 
-회사 관리 기기에서는 조직의 설치 정책을 따르세요. 설치에는 DMG 한 개만 필요합니다. GitHub가 자동 생성한 Source code 압축 파일에는 앱이 없으며 이전 안내문이 포함될 수 있습니다. 파일 검증에는 이 페이지의 SHA-256을 사용하세요.
+로컬 리뷰에는 Git이 필요합니다. AI 기능을 사용하면 선택한 공급자에 코드가 전달될 수 있습니다. 심볼 탐색과 바이트코드 조회는 Gradle을 실행하므로 신뢰하는 프로젝트에서만 사용하세요.
+
+## 서명 및 무결성
+
+앱과 DMG 모두 Developer ID로 서명하고 Apple 공증 티켓을 부착했습니다. DMG와 복사한 앱의 Gatekeeper 검사를 통과했습니다.
+
+| 항목 | 값 |
+| --- | --- |
+| 버전 | 0.3.0 (빌드 11) |
+| 앱 식별자 | `app.lemonade.mac` |
+| 아키텍처 | arm64 |
+| DMG 크기 | 22,010,203바이트 |
+| SHA-256 | `1d81be187a5b8bf255d3047b67680a9370c72b71be364ae39e2cde821e1cab26` |
+
+[SHA256SUMS](https://github.com/MinJunKweon/LemonADE-Releases/releases/download/v0.3.0/SHA256SUMS)를 DMG와 같은 폴더에 저장한 뒤 터미널에서 다음 명령으로 파일을 확인할 수 있습니다.
+
+```sh
+shasum -a 256 -c SHA256SUMS
+```
+
+설치에는 DMG 한 개만 필요합니다. GitHub가 자동으로 생성하는 Source code 압축 파일에는 앱이 없습니다.
